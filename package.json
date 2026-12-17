@@ -1,0 +1,27 @@
+{
+  "name": "task4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    
+    "watch": "tailwindcss -i ./Styles/input.css -o ./wwwroot/css/style.css --watch",
+
+    "build": "tailwindcss -i ./Styles/input.css -o ./wwwroot/css/style.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/menttares/Task4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/menttares/Task4/issues"
+  },
+  "homepage": "https://github.com/menttares/Task4#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

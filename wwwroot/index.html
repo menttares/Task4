@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game!</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/game.js" defer></script>
+</head>
+<body class="flex flex-col font-mono min-h-screen">
+
+    <header class="flex justify-end gap-3 p-1">
+        <button class="border-2 p-1 rounded-xl border-purple-500 hover:bg-purple-400" >карты</button>
+        <button class="border-2 p-1 rounded-xl border-purple-500 hover:bg-purple-400">Настройки</button>
+    </header>
+
+    <main class="flex flex-col justify-center items-center mt-[10vh] gap-4">
+        
+        <!--Главный маг-->
+        <section class="flex justify-center">
+            <div class="flex flex-col justify-center items-center gap-2">
+                <div class="sprite sprite--wizard-image"></div>
+                <span >Маг</span>
+            </div>
+        </section>
+
+        <!--Карточный стол-->
+        <section class="flex items-center justify-center gap-2">
+            <!--Слот для карта мага-->
+            <div class="card-slot""></div>
+            
+            <!--VS-->
+            <div>
+                <div class="sprite sprite--crystal-ball"></div>
+            </div>
+
+            <!--Слот для карты игрока-->
+            <div class="card-slot""></div>
+        </section>
+
+        <!--Колода-->
+        <section class="mt-[5vh]">
+            <div class="flex -space-x-8">
+                <div class="card-playing" draggable="true"></div>
+                <div class="card-playing"></div>
+                <div class="card-playing"></div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

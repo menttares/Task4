@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+
+@layer components {
+
+    /*Кастомный*/
+    .card-slot  {
+        @apply w-32 aspect-[5/7] rounded-xl border-2
+            border-dashed border-purple-400;
+    }
+
+    .card-playing {
+        @apply w-32 aspect-[5/7] rounded-xl border-2
+            border-solid bg-white border-purple-400
+            cursor-pointer transition-transform duration-200;
+    }
+
+    .card-playing:hover {
+        @apply z-10 -translate-y-8 scale-110;
+    }
+}
+
+
+
+/*Для спрайтов*/
+.sprite {
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    image-rendering: pixelated;
+    aspect-ratio: 1;
+}
+
+
+.sprite--wizard-image {
+    background-image: url("../sprites/Mag.png");
+     width: clamp(96px, 15vw, 256px);
+}
+
+.sprite--crystal-ball {
+    background-image: url("../sprites/Crystal_ball.png");
+    width: clamp(48px, 7.5vw, 128px);
+}
